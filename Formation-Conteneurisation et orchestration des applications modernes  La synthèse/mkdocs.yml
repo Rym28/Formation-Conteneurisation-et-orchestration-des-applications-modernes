@@ -1,0 +1,110 @@
+site_name: "Conteneurisation et orchestration des applications modernes (MG918)"
+site_description: "Ateliers pratiques de la formation ib Cegos MG918 : Conteneurisation et orchestration des applications modernes, la synthèse."
+site_author: "Rym Regaieg"
+copyright: "Copyright &copy; 2026 Rym Regaieg"
+site_url: "https://rym28.github.io/Conteneurisation-et-orchestration-des-applications-modernes/"
+repo_url: "https://github.com/Rym28/Conteneurisation-et-orchestration-des-applications-modernes"
+repo_name: "Rym28/Conteneurisation-et-orchestration-des-applications-modernes"
+
+theme:
+  name: material
+  language: fr
+  palette:
+    # Mode Clair
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/weather-night
+        name: "Passer au mode sombre"
+    # Mode Sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: "Passer au mode clair"
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+extra_javascript:
+  - javascripts/slides.js
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - md_in_html
+  - attr_list
+  - def_list
+  - tables
+  - toc:
+      permalink: true
+
+# Pages de l'ancienne formation Kubernetes (XW335, Campus Summer Portal) : conservées, non publiées
+exclude_docs: |
+  application.md
+  setup-environnement.md
+  cluster-aws-express.md
+  corrections/
+  labs/01-provisionnement-cluster.md
+  labs/02-pods-trois-briques.md
+  labs/03-deploiements-resilience-rollback.md
+  labs/04-reseau-services-dns.md
+  labs/05-configuration-stockage-persistant.md
+  labs/06-exploitation-observabilite-debugging.md
+  labs/07-securite-quotas-isolement-reseau.md
+  support-cours.md
+
+nav:
+  - Accueil: index.md
+  - Ateliers Pratiques:
+      - Vue d'Ensemble: labs/index.md
+      - "Jour 1":
+          - "Atelier 00 : Préparer l'environnement": labs/00-installation-cluster-cloudshell.md
+          - "Atelier 01 : Workflow collaboratif avec Git": labs/01-git-workflow-collaboratif.md
+          - "Atelier 02, partie 1 : Terraform": labs/02-1-terraform.md
+          - "Atelier 02, partie 2 : Ansible": labs/02-2-ansible.md
+          - "Atelier 03 : Images Docker": labs/03-images-docker.md
+          - "Atelier 04 : Réseau, stockage et Compose": labs/04-reseau-stockage-compose.md
+          - "Atelier 05, partie 1 : CI GitLab et registre": labs/05-1-gitlab-ci.md
+          - "Atelier 05, partie 2 (facultative) : Jenkins": labs/05-2-jenkins.md
+      - "Jour 2":
+          - "Atelier 06 : Kubernetes déploie et répare": labs/06-kubernetes-deployer-reparer.md
+          - "Atelier 07 : Exposer, configurer, isoler": labs/07-exposer-configurer-isoler.md
+          - "Atelier 08 : Helm et sidecar": labs/08-helm-packager.md
+          - "Atelier 09 : CaaS avec Knative": labs/09-caas-knative.md
+  - Évaluation des Acquis: evaluation.md
