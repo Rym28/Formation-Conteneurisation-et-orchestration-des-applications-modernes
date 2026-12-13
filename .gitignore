@@ -4,3 +4,4 @@
 !/.gitignore
 !/Formation-Conteneurisation et orchestration des applications modernes  La synthèse/
 !/.github/
+!/cloudflare-build.sh
