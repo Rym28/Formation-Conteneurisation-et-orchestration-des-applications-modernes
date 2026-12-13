@@ -1,0 +1,5 @@
+# Ce dépôt ne publie QUE le dossier de la formation MG918.
+# Tout le reste (comptes-*.csv, xlsx, fiches d'accès, bons de commande, autres formations) reste local.
+/*
+!/.gitignore
+!/Formation-Conteneurisation et orchestration des applications modernes  La synthèse/
